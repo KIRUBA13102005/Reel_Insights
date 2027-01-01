@@ -191,3 +191,14 @@ Reel_Insights/
 ---
 
 *Reel Insights – Exploring the Global Movie Industry Through Data.*
+
+## 📸 Application Screenshots
+
+### 1. Dashboard
+![Reel Insights Dashboard](screenshots/dashboard.png)
+
+### 2. Movie Filters
+![Movie Filters](screenshots/filters.png)
+
+### 3. SQL Query Explorer
+![SQL Query Explorer](screenshots/query_explorer.png)
